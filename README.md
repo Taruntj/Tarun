@@ -5,11 +5,11 @@ Shvetambara style vertical reel (`1080×1920`, `30 fps`, `29.53 s`) in simple Hi
 ![Preview Contact Sheet](reel_preview_sheet.jpg)
 
 ## Download MP4
-Go to the [Releases](https://github.com/Taruntj/Tarun/releases/tag/v1.0-rishabhdev-reel) page to download:
-- **`bhagwan_rishabhdev_reel.mp4`** (`33.3 MB`) — High-bitrate master (`1080×1920`, `30 fps`, H.264 + AAC 48 kHz stereo)
-- **`bhagwan_rishabhdev_reel_share.mp4`** (`5.7 MB`) — Fast-start share-ready copy for Instagram Reels, WhatsApp & YouTube Shorts
+- **Share-Ready Copy (`5.7 MB`, Instagram Reels / WhatsApp / YouTube Shorts):** [Download bhagwan_rishabhdev_reel_share.mp4](https://github.com/Taruntj/Tarun/raw/main/videos/bhagwan_rishabhdev_reel_share.mp4)
+- **Master Copy (`33.3 MB`, High Bitrate):** [Download bhagwan_rishabhdev_reel.mp4](https://github.com/Taruntj/Tarun/raw/main/videos/bhagwan_rishabhdev_reel.mp4)
 
 ## Specs & Tools
+- **Resolution & FPS:** `1080×1920`, `30 fps`, `29.53 s`, H.264 (`yuv420p`) + AAC `48 kHz` stereo
 - **Animation & Render:** Hyperframes (`v0.10.74`)
 - **Video/Audio Processing:** FFmpeg (`6.1.1`)
 - **Caption Timing Verification:** OpenAI Whisper (`base`)
