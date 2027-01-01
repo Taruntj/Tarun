@@ -120,11 +120,11 @@ object InvoicePdfGenerator {
         val linePaint = Paint().apply {
             color = Color.parseColor("#CBD5E1")
             strokeWidth = 0.8f
-            style = Paint.Style.STROKE
+            this.style = Paint.Style.STROKE
         }
         val accentFill = Paint().apply {
             color = accent
-            style = Paint.Style.FILL
+            this.style = Paint.Style.FILL
         }
 
         var y = margin
