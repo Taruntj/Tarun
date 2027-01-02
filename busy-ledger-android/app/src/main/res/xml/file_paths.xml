@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<paths>
-    <cache-path name="shared_pdfs" path="invoices/" />
-    <files-path name="company_assets" path="company_assets/" />
-    <files-path name="backup_staging" path="backups/" />
-</paths>
